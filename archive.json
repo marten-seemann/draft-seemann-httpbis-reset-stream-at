@@ -1,6 +1,6 @@
 {
   "magic": "E!vIA5L86J2I",
-  "timestamp": "2026-12-15T17:47:39.190488+00:00",
+  "timestamp": "2026-12-17T04:02:01.081214+00:00",
   "repo": "marten-seemann/draft-seemann-httpbis-reset-stream-at",
   "labels": [
     {
@@ -49,6 +49,23 @@
       "color": "ffffff"
     }
   ],
-  "issues": [],
+  "issues": [
+    {
+      "number": 1,
+      "id": "I_kwDOTHqN0c8AAAABo_dENg",
+      "title": "Fill in Section 4 (Security Considerations)",
+      "url": "https://github.com/marten-seemann/draft-seemann-httpbis-reset-stream-at/issues/1",
+      "state": "OPEN",
+      "author": "akh7177",
+      "authorAssociation": "NONE",
+      "assignees": [],
+      "labels": [],
+      "body": "Section 4 is currently a TODO Security placeholder. A few risks worth covering would be send buffer pinning, overhead under load and caching hazards.\n\nHappy to open a PR drafting Section 4 if this aligns with what you want to include.",
+      "createdAt": "2026-12-16T06:55:50Z",
+      "updatedAt": "2026-12-16T06:55:50Z",
+      "closedAt": null,
+      "comments": []
+    }
+  ],
   "pulls": []
 }
